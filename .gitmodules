@@ -5,6 +5,9 @@
 [submodule "dissimilarities"]
 	path = dissimilarities
 	url = https://github.com/edelweiss611428/dissimilarities
+[submodule "emeans"]
+	path = emeans
+	url = https://github.com/cran/emeans
 [submodule "rupturesRcpp"]
 	path = rupturesRcpp
 	url = https://github.com/edelweiss611428/rupturesrcpp
